@@ -23,7 +23,7 @@
     },
     "homepage": "https://github.com/samnoh/ts-decorators#readme",
     "devDependencies": {
-        "tsc-watch": "^2.4.0",
+        "tsc-watch": "^7.2.1",
         "typescript": "^3.5.3"
     }
 }
